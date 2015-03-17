@@ -2,9 +2,9 @@ Source: ftp://ftp.fu-berlin.de/doc/iso/iso3166-countrycodes.txt
 
 Latest change: May 10 2013
 
+----
 Country 					A 2 	A 3 	Number
-----------------------------------------------------------------------
-
+------------------------------------------------------------------------
 Ã…LAND ISLANDS 					AX 	ALA 	248
 AFGHANISTAN 					AF 	AFG 	004
 ALBANIA 					AL 	ALB 	008
